@@ -49,7 +49,7 @@
     "@fingerprintjs/eslint-config-dx-team": "^3.2.0",
     "@fingerprintjs/prettier-config-dx-team": "^0.2.0",
     "@fingerprintjs/tsconfig-dx-team": "^0.0.2",
-    "@playwright/test": "^1.57.0",
+    "@playwright/test": "^1.66.0",
     "@rollup/plugin-json": "^6.1.0",
     "@rollup/plugin-typescript": "^12.1.2",
     "@types/jest": "^29.5.14",
