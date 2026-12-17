@@ -11,7 +11,7 @@ import { Protocol } from './types'
  * @return {boolean} Returns true if the protocol is supported, otherwise false.
  */
 export function isSupportedProtocol(protocol: string): protocol is Protocol {
-  return (SUPPORTED_PROTOCOLS as string[]).includes(protocol)
+  return SUPPORTED_PROTOCOLS.some((supportedProtocol) => supportedProtocol === protocol)
 }
 
 /**

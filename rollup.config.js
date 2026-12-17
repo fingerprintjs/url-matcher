@@ -3,9 +3,10 @@ import jsonPlugin from '@rollup/plugin-json'
 import external from 'rollup-plugin-peer-deps-external'
 import { dts } from 'rollup-plugin-dts'
 import licensePlugin from 'rollup-plugin-license'
+import { readFileSync } from 'fs'
 import { join } from 'path'
 
-const { dependencies = {}, main, module, types } = require('./package.json')
+const { dependencies = {}, main, module, types } = JSON.parse(readFileSync(join(__dirname, 'package.json'), 'utf8'))
 
 const inputFile = 'src/index.ts'
 
