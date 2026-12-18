@@ -163,7 +163,7 @@ export function parseRoutes<Metadata>(
         // If routes are equally specific, sort by the longest route first
         return b.route.length - a.route.length
       } else {
-        return b.specificity! - a.specificity!
+        return (b.specificity ?? 0) - (a.specificity ?? 0)
       }
     })
   }
